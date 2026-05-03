@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кривий Ріг 2030 — Smart City Recovery</title>
+  <meta name="description"
+    content="Концепція повоєнного відновлення Кривого Рогу за принципом Build Back Better та Smart City">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="particles"></canvas>
+  <div class="scroll-progress"></div>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <div class="dot"></div>KR Smart 2030
+      </div>
+      <ul class="nav-links">
+        <li><a href="#overview">Огляд</a></li>
+        <li><a href="#components">Компоненти</a></li>
+        <li><a href="#mobility">Мобільність</a></li>
+        <li><a href="#environment">Довкілля</a></li>
+        <li><a href="#governance">Громадяни</a></li>
+        <li><a href="#roadmap">План дій</a></li>
+        <li><a href="#budget">Бюджет</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="overview">
+    <div class="hero-bg"><img src="hero.png" alt="Kryvyi Rih Smart City"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><span class="icon">🇺🇦</span> Build Back Better · Smart City</div>
+      <h1>Кривий Ріг <span>2030</span>: Розумне місто майбутнього</h1>
+      <p class="hero-subtitle">Авторська концепція повоєнного відновлення найдовшого міста Європи через інтеграцію трьох
+        ключових компонентів Smart City — мобільності, довкілля та цифрового врядування.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="value">126 км</div>
+          <div class="label">Протяжність міста</div>
+        </div>
+        <div class="hero-stat">
+          <div class="value">~620 тис</div>
+          <div class="label">Населення</div>
+        </div>
+        <div class="hero-stat">
+          <div class="value">7</div>
+          <div class="label">Районів</div>
+        </div>
+        <div class="hero-stat">
+          <div class="value">3</div>
+          <div class="label">Smart-компоненти</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BBB PRINCIPLES -->
+  <section id="bbb">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag"><span class="line"></span>Build Back Better</div>
+        <h2>Принципи відбудови</h2>
+        <p>Міжнародний підхід, який перетворює кризу на можливість якісної трансформації міста</p>
+      </div>
+      <div class="bbb-grid reveal">
+        <div class="bbb-card">
+          <div class="number">01</div>
+          <h3>Стійкість</h3>
+          <p>Відбудова з урахуванням ризиків — створення інфраструктури, здатної протистояти майбутнім загрозам.
+            Антидронові системи, розподілена енергетика, резервне водопостачання.</p>
+        </div>
+        <div class="bbb-card">
+          <div class="number">02</div>
+          <h3>Інклюзивність</h3>
+          <p>Кожне рішення проходить перевірку на доступність для ветеранів, людей з інвалідністю, літніх людей та ВПО.
+            Безбар'єрний транспорт, цифрова грамотність, участь громади.</p>
+        </div>
+        <div class="bbb-card">
+          <div class="number">03</div>
+          <h3>Екологічність</h3>
+          <p>Перехід від міста суто промислових заводів до сучасної "зеленої" економіки. Зменшення шкідливих викидів, переробка відходів, створення сучасного індустріального парку «Кривбас».</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THREE COMPONENTS -->
+  <section id="components">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag"><span class="line"></span>Три складові</div>
+        <h2>Компоненти розумного міста</h2>
+        <p>Інтеграція трьох ключових напрямків у єдину цифрову екосистему</p>
+      </div>
+      <div class="components-grid reveal">
+        <div class="card component-card">
+          <div class="card-icon mobility">🚊</div>
+          <h3>Smart Mobility</h3>
+          <p>Інтелектуальна транспортна система для найдовшого міста Європи</p>
+          <ul class="card-features">
+            <li>Модернізація швидкісного трамваю з IoT-сенсорами</li>
+            <li>Єдиний електронний квиток «Картка криворіжця 2.0»</li>
+            <li>Мережа станцій для зарядки електромобілів</li>
+            <li>Адаптивні smart-світлофори (AI)</li>
+            <li>Зручні вагони без сходинок</li>
+          </ul>
+        </div>
+        <div class="card component-card">
+          <div class="card-icon environment">🌿</div>
+          <h3>Smart Environment</h3>
+          <p>Екологічна трансформація промислового міста</p>
+          <ul class="card-features">
+            <li>IoT-мережа моніторингу повітря (150+ датчиків)</li>
+            <li>Віртуальна карта екологічного стану міста</li>
+            <li>Зелені коридори та зелений щит</li>
+            <li>Використання сонячної енергії</li>
+            <li>Smart Water — моніторинг водопостачання</li>
+          </ul>
+        </div>
+        <div class="card component-card">
+          <div class="card-icon governance">👥</div>
+          <h3>Smart Governance & Citizens</h3>
+          <p>Електронні сервіси та залучення громади</p>
+          <ul class="card-features">
+            <li>Єдина платформа «Відновлення Кривбасу»</li>
+            <li>Громадський бюджет на проєкти відбудови</li>
+            <li>Open Data портал із GIS-візуалізацією</li>
+            <li>Мобільний ЦНАП для громадян</li>
+            <li>AI-чат-бот для адмінпослуг</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SMART MOBILITY DEEP DIVE -->
+  <section id="mobility" style="background: rgba(59,130,246,0.02);">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag"><span class="line"></span>Компонент 1</div>
+        <h2>Smart Mobility</h2>
+        <p>Транспортна революція для міста довжиною 126 км</p>
+      </div>
+
+      <div class="deep-section reveal">
+        <div class="deep-image"><img src="mobility.png" alt="Smart Mobility"></div>
+        <div class="deep-content">
+          <div class="subtitle">Проєкт: KrivbasTransit 2.0</div>
+          <h3>Об'єднана транспортна мережа</h3>
+          <p>Модернізація унікального швидкісного трамваю (метротрам) із впровадженням IoT-сенсорів на кожному вагоні,
+            GPS-трекінгу в реальному часі, та інтеграцією з автобусами і тролейбусами через єдину мобільну платформу.</p>
+          <p><strong>Ключові рішення:</strong></p>
+          <ul class="card-features">
+            <li>Закупівля 40 низькопідлогових вагонів (Pesa/Škoda)</li>
+            <li>Оновлення 6 підземних станцій метротрамваю</li>
+            <li>200 розумних зупинок з e-ink розкладом</li>
+            <li>Велоінфраструктура: 80 км захищених доріжок</li>
+            <li>3 перехоплюючі парковки (залиш авто – пересядь на трамвай)</li>
+          </ul>
+          <div class="callout">
+            <h4>♿ Інклюзивність</h4>
+            <p>100% нових зупинок — безбар'єрні. Аудіоінформатори, тактильна плитка, місця для колясок та інвалідних
+              візків.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics-grid reveal">
+        <div class="metric-card">
+          <div class="metric-value blue counter" data-target="40" data-suffix="%">0%</div>
+          <div class="metric-label">Скорочення часу в дорозі</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value green counter" data-target="85" data-suffix="%">0%</div>
+          <div class="metric-label">Покриття GPS-трекінгом</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value purple counter" data-target="200">0</div>
+          <div class="metric-label">Розумних зупинок</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value amber counter" data-target="25" data-suffix="%">0%</div>
+          <div class="metric-label">Зниження CO₂ від транспорту</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SMART ENVIRONMENT DEEP DIVE -->
+  <section id="environment">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag"><span class="line"></span>Компонент 2</div>
+        <h2>Smart Environment</h2>
+        <p>Від найбруднішого міста — до зеленого промислового міста нового типу</p>
+      </div>
+
+      <div class="deep-section reverse reveal">
+        <div class="deep-image"><img src="environment.png" alt="Smart Environment"></div>
+        <div class="deep-content">
+          <div class="subtitle">Проєкт: GreenKrivbas</div>
+          <h3>Цифровий екологічний щит міста</h3>
+          <p>ArcelorMittal Кривий Ріг — понад 80% промислових викидів міста. GreenKrivbas створює розподілену мережу
+            IoT-датчиків якості повітря (PM2.5, PM10, SO₂, NO₂, CO) з онлайн-картою екології всього міста.</p>
+          <p><strong>Архітектура рішення:</strong></p>
+          <ul class="card-features">
+            <li>150 стаціонарних + 50 мобільних датчиків повітря</li>
+            <li>Спеціальна мережа зв'язку для передачі даних</li>
+            <li>Прогнозування рівня забруднення на 2 дні вперед</li>
+            <li>Відкритий сайт з інформацією про повітря</li>
+            <li>Автоматичні сповіщення громадянам</li>
+          </ul>
+          <div class="callout">
+            <h4>💰 Економічна доцільність</h4>
+            <p>Проєкт окупиться за 3 роки. Зменшаться витрати на лікування хвороб дихальних шляхів (економія €15 млн/рік). Зростання вартості
+              нерухомості на 8–12% у зелених зонах.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-col reveal">
+        <div>
+          <h3 style="margin-bottom: 1.5rem;">Прогрес очищення міста</h3>
+          <div class="progress-item">
+            <div class="progress-header"><span class="progress-label">Закриття старих заводських печей</span><span
+                class="progress-value">75%</span></div>
+            <div class="progress-bar">
+              <div class="progress-fill blue" data-width="75%"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-header"><span class="progress-label">Мережа IoT-датчиків</span><span
+                class="progress-value">45%</span></div>
+            <div class="progress-bar">
+              <div class="progress-fill green" data-width="45%"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-header"><span class="progress-label">Зелені коридори</span><span
+                class="progress-value">30%</span></div>
+            <div class="progress-bar">
+              <div class="progress-fill green" data-width="30%"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-header"><span class="progress-label">Сонячні панелі на громадських будівлях</span><span
+                class="progress-value">20%</span></div>
+            <div class="progress-bar">
+              <div class="progress-fill purple" data-width="20%"></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 1.5rem;">Цільові показники до 2030</h3>
+          <div class="metrics-grid" style="grid-template-columns: 1fr 1fr;">
+            <div class="metric-card">
+              <div class="metric-value green counter" data-target="50" data-suffix="%">0%</div>
+              <div class="metric-label">Зменшення шкідливого пилу</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value blue counter" data-target="150">0</div>
+              <div class="metric-label">Га зелених зон</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value amber counter" data-target="30">0</div>
+              <div class="metric-label">МВт сонячної енергії</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value purple counter" data-target="200">0</div>
+              <div class="metric-label">IoT-датчиків</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SMART GOVERNANCE -->
+  <section id="governance" style="background: rgba(139,92,246,0.02);">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag"><span class="line"></span>Компонент 3</div>
+        <h2>Smart Governance & Citizens</h2>
+        <p>Цифрове врядування, прозорість відбудови та участь кожного громадянина</p>
+      </div>
+
+      <div class="deep-section reveal">
+        <div class="deep-image"><img src="governance.png" alt="Smart Governance"></div>
+        <div class="deep-content">
+          <div class="subtitle">Проєкт: Citizen Hub Krivbas</div>
+          <h3>Єдина цифрова платформа громади</h3>
+          <p>Інтеграція «Картки криворіжця», GIS-порталу, громадського бюджету та Open Data в єдину екосистему.
+            Кожен громадянин може відстежувати хід відновлення, голосувати за пріоритети та отримувати послуги онлайн.
+          </p>
+          <ul class="card-features">
+            <li>Дашборд відновлення міста в реальному часі</li>
+            <li>Голосування за проєкти відбудови (блокчейн)</li>
+            <li>Інтерактивна GIS-карта пошкоджень та відновлення</li>
+            <li>AI-чат-бот для 50+ адмінпослуг</li>
+            <li>Модуль підтримки ветеранів та ВПО</li>
+            <li>Цифрова грамотність: навчання 10 000 осіб/рік</li>
+          </ul>
+          <div class="callout">
+            <h4>🔐 Кібербезпека</h4>
+            <p>Двофакторна автентифікація, шифрування даних, повна відповідність законам України. Резервні
+              дата-центри для роботи під час обстрілів.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE MAP -->
+  <section id="map">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag"><span class="line"></span>Цифрова карта</div>
+        <h2>IoT-екосистема Кривого Рогу</h2>
+        <p>Інтерактивна візуалізація розміщення сенсорів та інфраструктури</p>
+      </div>
+      <div class="card reveal" style="padding: 1rem;">
+        <canvas id="city-map" style="width:100%;"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section id="roadmap">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag"><span class="line"></span>Дорожня карта</div>
+        <h2>Етапи реалізації</h2>
+        <p>Поетапне впровадження з урахуванням реалій воєнного та повоєнного часу</p>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-year">Фаза 1 · 2025–2026</div>
+            <h4>Фундамент</h4>
+            <p>Створення мережі зв'язку, встановлення перших 50 екологічних датчиків, запуск сайту with Open Data, 
+              перевірка стану доріг, купівля перших 10 трамвайних вагонів.</p>
+            <div style="margin-top:8px;"><span class="tag-pill blue">IoT</span><span class="tag-pill green">Старт</span>
+            </div>
+          </div>
+          <div class="timeline-dot"></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-year">Фаза 2 · 2026–2027</div>
+            <h4>Масштабування</h4>
+            <p>150 датчиків повітря, перша версія онлайн-карти екології, єдиний електронний квиток, 100 smart-зупинок, запуск додатку для громадян (Citizen Hub), 30 км велодоріжок.</p>
+            <div style="margin-top:8px;"><span class="tag-pill purple">Онлайн-карта</span><span
+                class="tag-pill amber">Єдиний квиток</span></div>
+          </div>
+          <div class="timeline-dot"></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-year">Фаза 3 · 2027–2029</div>
+            <h4>Інтеграція</h4>
+            <p>Єдина Data Platform, AI-аналітика, повна модернізація метротраму, 150 га зелених коридорів, електробусний
+              парк, Smart Water, повний Citizen Hub.</p>
+            <div style="margin-top:8px;"><span class="tag-pill blue">AI</span><span class="tag-pill green">Повна
+                інтеграція</span></div>
+          </div>
+          <div class="timeline-dot"></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-year">Фаза 4 · 2029–2030</div>
+            <h4>Smart City</h4>
+            <p>Місто стає повністю "розумним", управління на основі точних прогнозів, передача нашого досвіду іншим містам, отримання європейських сертифікатів якості.</p>
+            <div style="margin-top:8px;"><span class="tag-pill purple">Сертифікація якості</span><span
+                class="tag-pill amber">Масштабування</span></div>
+          </div>
+          <div class="timeline-dot"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUDGET -->
+  <section id="budget" style="background: rgba(6,182,212,0.02);">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-tag"><span class="line"></span>Фінансування</div>
+        <h2>Бюджет та джерела</h2>
+        <p>Орієнтовний кошторис та модель фінансування проєкту</p>
+      </div>
+
+      <div class="two-col reveal">
+        <div>
+          <h3 style="margin-bottom: 1rem;">Розподіл бюджету</h3>
+          <canvas id="budget-chart" style="width:100%;"></canvas>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 1rem;">Джерела фінансування</h3>
+          <table class="budget-table">
+            <thead>
+              <tr>
+                <th>Джерело</th>
+                <th>Обсяг</th>
+                <th>Тип</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ЄС / ЄБРР грант</td>
+                <td>€180M</td>
+                <td>Грант</td>
+              </tr>
+              <tr>
+                <td>GIZ / ПРООН</td>
+                <td>€45M</td>
+                <td>Технічна допомога</td>
+              </tr>
+              <tr>
+                <td>Держбюджет України</td>
+                <td>€80M</td>
+                <td>Бюджет</td>
+              </tr>
+              <tr>
+                <td>Міський бюджет КР</td>
+                <td>€30M</td>
+                <td>Бюджет</td>
+              </tr>
+              <tr>
+                <td>ArcelorMittal CSR</td>
+                <td>€50M</td>
+                <td>Інвестиції бізнесу</td>
+              </tr>
+              <tr>
+                <td>EIB кредит</td>
+                <td>€115M</td>
+                <td>Кредит</td>
+              </tr>
+              <tr class="total">
+                <td>Разом</td>
+                <td>€500M</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="callout reveal" style="margin-top: 3rem;">
+        <h4>📋 Життєздатність проєкту</h4>
+        <p><strong>Окупність:</strong> 4.5 роки. <strong>Чиста вигода за 10 років:</strong> €320M. Основні ефекти: зниження медичних
+          витрат (€15M/рік), зростання туристичного потоку (+35%), зростання вартості нерухомості (+12%), економія на
+          обслуговуванні інфраструктури (€8M/рік), залучення IT-компаній (~2000 робочих місць). Проєкт повністю відповідає екологічним стандартам Євросоюзу.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section id="conclusion">
+    <div class="section-inner" style="text-align: center;">
+      <div class="reveal">
+        <div class="section-tag" style="justify-content: center;"><span class="line"></span>Висновок</div>
+        <h2 style="margin-bottom: 1.5rem;">Кривий Ріг — не просто відбудувати, а якісно змінити</h2>
+        <p style="max-width: 800px; margin: 0 auto 2rem; color: var(--text-secondary); font-size: 1.1rem;">
+          Ця концепція демонструє, що повоєнне відновлення — це не повернення до старого, а стрибок у майбутнє.
+          Інтеграція Smart Mobility, Smart Environment та Smart Governance у єдину екосистему здатна перетворити
+          промислове мономісто на сучасний, інклюзивний та сталий Smart City європейського рівня.
+        </p>
+        <p style="max-width: 800px; margin: 0 auto 2rem; color: var(--text-secondary);">
+          <strong>ТРИ КЛЮЧОВІ ПРИНЦИПИ:</strong>
+        </p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-top: 2rem;">
+          <span class="tag-pill blue" style="font-size:0.9rem; padding: 8px 20px;">🚊 Smart Mobility</span>
+          <span class="tag-pill green" style="font-size:0.9rem; padding: 8px 20px;">🌿 Smart Environment</span>
+          <span class="tag-pill purple" style="font-size:0.9rem; padding: 8px 20px;">👥 Smart Governance</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="#overview">Огляд</a>
+      <a href="#components">Компоненти</a>
+      <a href="#roadmap">План дій</a>
+      <a href="#budget">Бюджет</a>
+    </div>
+    <p>Кривий Ріг 2030 · Smart City Recovery Concept · Build Back Better · 2025</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
